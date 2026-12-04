@@ -1,4 +1,5 @@
 # Proceso interno del método create del atributo messages: client.messages.create(...) 
+import requests, os
 
 r = requests.post(
     "https://api.anthropic.com/v1/messages",
